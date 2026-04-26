@@ -1,0 +1,18 @@
+[project]
+name = "clipmake"
+version = "0.1.0"
+description = "ClipMake — generate viral vertical clips from long-form video and text"
+requires-python = ">=3.12"
+
+[tool.uv.workspace]
+members = ["apps/api", "packages/pipeline"]
+
+[tool.uv.sources]
+pipeline = { workspace = true }
+api = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "ruff>=0.6.0",
+    "pytest>=8.0.0",
+]

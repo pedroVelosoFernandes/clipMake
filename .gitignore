@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ClipMake
+.env
+data/uploads/
+data/jobs/
+node_modules/
+apps/dashboard/dist/
+.venv/
+uv.lock
+.claude
